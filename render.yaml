@@ -1,0 +1,9 @@
+services:
+  - type: web
+    name: vera-ai-challenge
+    runtime: python
+    plan: free
+    buildCommand: echo "No external dependencies"
+    startCommand: python bot.py
+    healthCheckPath: /v1/healthz
+    autoDeploy: true

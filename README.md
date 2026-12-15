@@ -24,6 +24,10 @@ Set `PORT` or `HOST` to change the bind address. The service exposes `GET /v1/he
 
 `submission.jsonl` contains the 30 deterministic test pairs selected by `dataset/generate_dataset.py`; each line includes its test ID and context IDs alongside the composed result.
 
+## Deploy to Render
+
+The root `render.yaml` configures a free Python web service. In Render, choose **New → Blueprint**, connect this repository, and deploy the Blueprint. After deployment, check `https://YOUR-SERVICE.onrender.com/v1/healthz` and submit the base URL. Free instances can sleep or restart, which clears in-memory context; upgrade to an always-on plan before a scheduled judge run if reliability matters.
+
 ## Most useful additional context
 
 The biggest improvement would come from a trusted action layer: verified appointment availability and booking confirmation, enrollment/renewal links, Google Business Profile write permissions, and merchant-approved customer messaging. Those capabilities would let Vera complete the next step after a YES instead of drafting or requesting confirmation.
