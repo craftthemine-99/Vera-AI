@@ -1,6 +1,6 @@
 services:
   - type: web
-    name: vera-ai-challenge
+    name: vera-ai-craftthemine-99
     runtime: python
     plan: free
     buildCommand: echo "No external dependencies"
